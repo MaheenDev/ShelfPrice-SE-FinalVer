@@ -1,6 +1,6 @@
 # Shelf Price
 
-Live site: https://shelf-price.vercel.app
+Live site: 
 
 Shelf Price is a single-shop pricing desk for clothing. A shop signs in, answers three questions about overhead and margin, uploads a catalog and a sales log, and gets a ranked table plus one suggested price per product.
 
