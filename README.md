@@ -3,7 +3,8 @@
 Live site: https://shelfprice-app.vercel.app
 
 # PLEASE USE THE SAMPLE FROM THE FOLDER SAMPLETOUSE 
-# - there should be 2 csv files upload that into the app to proceed.
+# There should be 2 csv files upload that into the app to proceed.
+the CSV files: Product_Log.csv and Sales_Log.csv
 
 Shelf Price is a single-shop pricing desk for clothing. A shop signs in, answers three questions about overhead and margin, uploads a catalog and a sales log, and gets a ranked table plus one suggested price per product.
 
