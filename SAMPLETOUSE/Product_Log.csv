@@ -1,0 +1,15 @@
+"MASTER PRODUCT CATALOG & LIVE STOCK TRACKER (NOV 10 – DEC 20, 2026)",,,,,,,,,,,,,,
+SKU,Product_Name,Category,Color,Size,Unit_Cost,Retail_Price,Opening_Stock,Reorder_Point,Total_Restocked,Total_Sold,Current_Stock,Stock_Status,Gross_Sales_Rev,Last_Sold_Date
+TOP-TEE01-BLK-S,Heavyweight Boxy Tee,Tops,Black,S,$65.00,$220.00,45,10,0,17,28,In Stock,"$3,482.00",No Sales
+TOP-TEE01-BLK-M,Heavyweight Boxy Tee,Tops,Black,M,$65.00,$220.00,60,14,25,19,66,In Stock,"$3,869.20",No Sales
+TOP-TEE01-BLK-L,Heavyweight Boxy Tee,Tops,Black,L,$65.00,$220.00,52,12,22,23,51,In Stock,"$4,733.00",No Sales
+TOP-TEE01-WHT-M,Heavyweight Boxy Tee,Tops,White,M,$65.00,$220.00,42,10,0,33,9,Low Stock - Reorder,"$6,682.20",No Sales
+TOP-SWT06-CRM-L,Brushed Fleece Crewneck,Tops,Cream,L,$135.00,$390.00,32,8,18,19,31,In Stock,"$6,883.50",No Sales
+BTM-CRG02-OLV-30,Tapered Cargo Pants,Bottoms,Olive,30,$160.00,$480.00,28,6,0,22,6,Low Stock - Reorder,"$9,808.80",No Sales
+BTM-CRG02-OLV-32,Tapered Cargo Pants,Bottoms,Olive,32,$160.00,$480.00,35,8,16,7,44,In Stock,"$3,288.00",No Sales
+BTM-DNM07-IND-32,Wide-Leg Raw Denim,Bottoms,Indigo,32,$185.00,$540.00,28,6,15,29,14,In Stock,"$14,565.60",No Sales
+OUT-HDY03-GRY-M,Garment-Dyed Zip Hoodie,Outerwear,Grey,M,$190.00,$560.00,26,6,15,39,2,Low Stock - Reorder,"$20,447.20",No Sales
+OUT-HDY03-GRY-L,Garment-Dyed Zip Hoodie,Outerwear,Grey,L,$190.00,$560.00,30,8,15,15,30,In Stock,"$8,097.60",No Sales
+OUT-JKT04-NVY-L,Canvas Chore Jacket,Outerwear,Navy,L,$240.00,$690.00,22,5,14,28,8,In Stock,"$18,181.50",No Sales
+ACC-CAP05-BLK-OS,Washed Twill Dad Cap,Accessories,Black,OS,$42.00,$160.00,50,10,20,16,54,In Stock,"$2,389.60",No Sales
+TOTAL,,,,,,,450,,160,267,343,,"$102,428.20",
